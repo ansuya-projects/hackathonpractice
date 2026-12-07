@@ -1,3 +1,4 @@
 # hackathonpractice
-this is my first repository
-author - Ansuya D Kulkarni
+This is my first repository.
+<br>
+Author - Ansuya D Kulkarni
